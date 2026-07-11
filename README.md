@@ -76,6 +76,30 @@ OpenCode: Open-source tool, multiple AI models (free ya self-hosted bhi) use kar
 
 Document ke mutabiq: Dono ki skills aur workflow same hain; farq sirf tool aur supported models ka hai.
 
+Concept 11: Cowork & OpenWork – Delegation with a Safety Ritual
+Concept
+
+Cowork aur OpenWork desktop apps hain. Inmein AI aapke computer ki files par kaam karti hai aur kisi bhi action se pehle plan dikhati hai. Aap approval dene ke baad hi AI kaam shuru karti hai.
+
+Workflow
+AI pehle plain English mein apna plan batati hai.
+User plan ko review karta hai.
+Approval ke baad AI code run karke task complete karti hai.
+
+Kab Kaunsa Tool Use Karein?
+Claude.ai / ChatGPT / Gemini: One-time tasks, learning aur exploration.
+Claude Code / OpenCode: Folder-based, recurring aur scheduled tasks.
+Cowork / OpenWork: Jab action se pehle plan dekh kar approve karna ho.
+
+Desktop apps matlab aise software jo aap apne computer par install karke chalate hain, browser (Chrome) ke andar nahi.
+
+Claude Code → Terminal-based tool (install hota hai, terminal/folder mein kaam karta hai).
+Cowork / OpenWork → Desktop apps (normal application window mein chalti hain).
+
+Important Point
+
+Yahan sirf code chalne ki jagah badalti hai, skills nahi. Brief, Code, Verify aur Keep ka process wahi rehta hai.
+
 
 
 
