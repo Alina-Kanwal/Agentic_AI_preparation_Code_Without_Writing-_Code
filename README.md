@@ -49,3 +49,20 @@ Code exact instructions follow karta hai.
 AI ko numbers dekar total, average aur **40 se zyada numbers** calculate karne ko kaho aur **code bhi show karne** ko bolo. Is se pata chalta hai ke AI code run karke exact result deti hai.
 
 Is exercise ka purpose ye hai ke tum dekho AI sirf answer guess nahi karti, balki code likh kar usay run karti hai aur exact result deti hai.
+
+Concept 9: Claude.ai – The Home Surface (and ChatGPT, Gemini)
+Concept
+
+Browser chat (Claude.ai, ChatGPT aur Gemini) is course ka home surface hai. Yahan AI code sandbox (temporary environment) mein run karti hai, isliye aapke computer ki koi file ya setting affect nahi hoti.
+
+Home Surface ka Workflow
+Data file upload karein.
+AI se write and run code kahen.
+Result ko Concept 6 ke mutabiq verify karein.
+Report ya file download/publish kar lein.
+
+
+
+
+
+
