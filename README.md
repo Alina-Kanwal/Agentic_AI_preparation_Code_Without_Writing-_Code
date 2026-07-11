@@ -127,6 +127,62 @@ Important Point
 
 Trust technology ko nahi, balki us script ko dein jo baar baar sahi kaam kar chuki ho.
 
+Short Recap (13 Concepts)
+Concept 1
+
+Code likhna zaroori nahi. AI code likhti aur run karti hai.
+
+Concept 2
+
+Code exact instructions follow karta hai. AI language choose karti hai; aap syntax nahi likhte.
+
+Concept 3
+
+Agar VPRF (Volume, Precision, Repetition, Files) mein se koi ek signal ho, to woh Code Problem hai.
+
+Concept 4
+
+AI ko estimate nahi, "Write and run code" keh kar computation karwao.
+
+Concept 5
+
+Program nahi, problem ka brief do (Goal, Input, Output, Rules, Edge Cases).
+
+Concept 6
+
+Result ko hamesha independently verify karo. Unverified result par action mat lo.
+
+Concept 7
+
+Error aaye to AI ko error dikhao. 3 failed attempts ke baad naya approach use karo.
+
+Concept 8
+
+Script aur brief save rakho taa ke future mein dobara use kar sako.
+
+Concept 9
+
+Claude.ai / ChatGPT / Gemini temporary sandbox mein code run karte hain.
+
+Concept 10
+
+Claude Code / OpenCode aapke folder mein kaam karte hain. Upload ki zarurat nahi.
+
+Concept 11
+
+Cowork / OpenWork pehle plan dikhati hain, approval ke baad kaam karti hain.
+
+Concept 12
+
+Real files par code chalate waqt: Backup, Dry Run, Small Folder, New Output Files ka rule follow karo.
+
+Concept 13
+
+Har problem AI se solve nahi hoti. High-risk aur human judgment wale tasks mein final decision insan ka hota hai.
+
+Important Point
+
+Aap programmer nahi, AI ke client hain. Kaam ko clearly brief karein, result verify karein aur scripts ko save rakhein.
 
 
 
