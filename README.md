@@ -100,6 +100,33 @@ Important Point
 
 Yahan sirf code chalne ki jagah badalti hai, skills nahi. Brief, Code, Verify aur Keep ka process wahi rehta hai.
 
+Concept 12: Blast Radius – The Rules for Code That Touches Your Files
+Concept
+
+Jab code aapke apne computer ki files par kaam karta hai, to ghalti ka nuksan bhi ho sakta hai. Isliye code chalane se pehle safety rules follow karna zaroori hai.
+
+4 Safety Rules
+1. Work on Copies
+
+Asli files par kaam karne se pehle unka backup/copy bana lein.
+
+2. Dry Run
+
+Rename, move ya delete karne se pehle AI se sirf plan dikhane ko kahen aur approval ke baad hi action kare.
+
+3. Scope the Territory
+
+AI ko sirf usi folder tak limited rakhein jahan problem hai, poore computer par nahi.
+
+4. Output to New Files
+
+Result hamesha nayi file mein save karein. Original files ko overwrite na karein.
+Yani Rule 4 ka maqsad permanent duplicate files banana nahi, balki original data ko pehle safe rakhna hai.
+
+Important Point
+
+Trust technology ko nahi, balki us script ko dein jo baar baar sahi kaam kar chuki ho.
+
 
 
 
