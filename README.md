@@ -61,6 +61,21 @@ AI se write and run code kahen.
 Result ko Concept 6 ke mutabiq verify karein.
 Report ya file download/publish kar lein.
 
+Concept 10: Claude Code & OpenCode – The Agent in Your Folder
+Concept
+Claude Code aur OpenCode terminal ke through aapke folder ke andar kaam karte hain. Browser ki tarah files upload karne ki zarurat nahi hoti, kyun ke AI folder ki files ko seedha access kar sakti hai.
+
+Strengths
+Files upload karne ki zarurat nahi.
+Scripts permanently folder mein rehti hain.
+Browser se zyada bade aur recurring tasks ke liye suitable hai.
+Apne computer aur folders par seedha kaam karta hai.
+
+Claude Code: Anthropic ka official tool, sirf Claude model use karta hai.
+OpenCode: Open-source tool, multiple AI models (free ya self-hosted bhi) use kar sakta hai.
+
+Document ke mutabiq: Dono ki skills aur workflow same hain; farq sirf tool aur supported models ka hai.
+
 
 
 
